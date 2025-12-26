@@ -5,9 +5,9 @@ void main() {
     // 1th task
 
     String firstName = "Ivan";
-    String lastName = "Ivanov";
     String middleName = "Ivanovich";
-    String fullName = firstName + " " + lastName + " " + middleName;
+    String lastName = "Ivanov";
+    String fullName =  lastName + " "+ firstName + " " +  middleName;
     System.out.println("Ф.И.О. сотрудника — " + fullName);
 
     //2nd task
